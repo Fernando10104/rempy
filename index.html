@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REMPY | Créditos rápidos y seguros en Paraguay</title>
+    <link rel="icon" href="rampyimg.jpeg" type="image/jpeg">
+    <meta name="description" content="Dinero rápido para lo que importa. ¡Sin estrés!" />
+    <meta name="author" content="REMPY" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="REMPY | Créditos rápidos y seguros en Paraguay" />
+    <meta property="og:description" content="Dinero rápido para lo que importa. ¡Sin estrés!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="rampyimg.jpeg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Fernando10104" />
+    <meta name="twitter:image" content="rampyimg.jpeg" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700&family=Open+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#134455',
+                        secondary: '#03A991',
+                        'secondary-hover': '#08A18D',
+                        'secondary-soft': '#63C3B8',
+                        tertiary: '#F0F9F7',
+                        'petrol-deep': '#0B4D56',
+                        'panel': '#1C4251',
+                    },
+                    fontFamily: {
+                        raleway: ['Raleway', 'sans-serif'],
+                        opensans: ['Open Sans', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+
+
+    <!-- ✅ Datos Estructurados (Schema.org) -->
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "REMPY",
+          "url": "https://rempy.com.py/",
+          "logo": "rampyimg.jpeg",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+595982513277",
+            "contactType": "customer service",
+            "areaServed": "Paraguay"
+          }
+        }
+        </script>
+
+
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        section[id] {
+            scroll-margin-top: 96px;
+        }
+        body {
+            font-family: 'Raleway', sans-serif;
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .pattern-grid {
+            background-image:
+                linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+            background-size: 44px 44px;
+        }
+        .blob {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(90px);
+            opacity: .5;
+            pointer-events: none;
+        }
+        ::selection {
+            background-color: #03A991;
+            color: #ffffff;
+        }
+    </style>
+    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
+    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
+</head>
+
+<body class="bg-white">
+    <!-- Header -->
+    <header class="fixed top-0 inset-x-0 z-50">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="mt-3 md:mt-5 bg-primary/85 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xl px-4 md:px-6 py-3 flex justify-between items-center">
+                <a href="#inicio" class="flex items-center gap-2">
+                    <img src="rampyimg.jpeg" alt="REMPY" class="w-9 h-9 rounded-full object-cover ring-2 ring-secondary" />
+                    <h1 class="text-2xl font-bold text-white">
+                        REMPY
+                    </h1>
+                </a>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button
+                        onclick="toggleMenu()"
+                        class="p-2 text-white"
+                        aria-label="Abrir menú"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="h-6 w-6"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                            id="menuIcon"
+                        >
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="h-6 w-6 hidden"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                            id="closeIcon"
+                        >
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:block">
+                    <ul class="flex space-x-8">
+                        <li><a href="#inicio" class="font-medium text-white/90 hover:text-secondary-soft transition-colors">Inicio</a></li>
+                        <li><a href="#ventajas" class="font-medium text-white/90 hover:text-secondary-soft transition-colors">Ventajas</a></li>
+                        <li><a href="#como_funciona" class="font-medium text-white/90 hover:text-secondary-soft transition-colors">¿Cómo funciona?</a></li>
+                        <li><a href="#contacto" class="font-medium text-white/90 hover:text-secondary-soft transition-colors">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="container mx-auto px-4 md:hidden hidden">
+            <div class="bg-primary/95 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xl mt-2 animate-fade-in">
+                <ul class="flex flex-col space-y-2 p-3">
+                    <li><a href="#inicio" class="block py-2 px-4 text-white hover:bg-panel rounded-xl transition-colors" onclick="closeMenu()">Inicio</a></li>
+                    <li><a href="#ventajas" class="block py-2 px-4 text-white hover:bg-panel rounded-xl transition-colors" onclick="closeMenu()">Ventajas</a></li>
+                    <li><a href="#como_funciona" class="block py-2 px-4 text-white hover:bg-panel rounded-xl transition-colors" onclick="closeMenu()">¿Cómo funciona?</a></li>
+                    <li><a href="#contacto" class="block py-2 px-4 text-white hover:bg-panel rounded-xl transition-colors" onclick="closeMenu()">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+<!-- Hero Section -->
+<section id="inicio" class="relative min-h-screen flex items-center overflow-hidden pt-28 pb-20 lg:pt-24">
+    <!-- Background -->
+    <div
+      class="absolute inset-0 z-0"
+      style="background-image: linear-gradient(135deg, #0B4D56 0%, #134455 55%, #1C4251 100%);"
+    ></div>
+    <div class="absolute inset-0 z-0 pattern-grid"></div>
+    <div class="blob w-96 h-96 -top-24 -left-24" style="background:#03A991;"></div>
+    <div class="blob w-80 h-80 bottom-0 right-0" style="background:#63C3B8;"></div>
+
+    <!-- Content -->
+    <div class="container mx-auto px-4 relative z-10 text-white">
+      <div class="grid lg:grid-cols-2 items-center gap-12">
+        <div class="animate-fade-in">
+          <div class="lg:hidden flex justify-center mb-6">
+            <img
+              src="rampyimg.jpeg"
+              alt="REMPY"
+              class="w-28 h-28 rounded-full object-cover shadow-2xl ring-4 ring-secondary"
+            />
+          </div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+            Servicio tercerizado de ventas de créditos con aprobación en el día en todo Paraguay
+          </h1>
+          <p class="text-xl md:text-2xl text-white/85">
+            Olvídate de requisitos imposibles. Lo hacemos simple.
+          </p>
+          <p class="text-xl md:text-2xl mb-8 text-white/85">
+            Aprobamos tu crédito al toque!
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a
+              href="https://wa.me/595982513277"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 0.5rem;
+                padding: 1rem 1.5rem;
+                border-radius: 9999px;
+                font-weight: 600;
+                color: #0B4D56;
+                background-color: #03A991;
+                text-decoration: none;
+                transition: background-color 0.3s ease, transform 0.2s ease;
+              "
+              onmouseover="this.style.backgroundColor='#08A18D'"
+              onmouseout="this.style.backgroundColor='#03A991'"
+            >
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                alt="WhatsApp Logo"
+                style="width: 1.5rem; height: 1.5rem;"
+              />
+              ¡Pedí tu crédito acá!
+            </a>
+
+            <a
+              href="formulario.html"
+              class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full border-2 border-secondary-soft text-white font-semibold hover:bg-white/10 hover:border-white transition duration-300"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-secondary-soft" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 3v4a1 1 0 001 1h4"/>
+              </svg>
+              Llená nuestro formulario
+            </a>
+          </div>
+        </div>
+
+        <!-- Logo destacado (desktop) -->
+        <div class="hidden lg:flex justify-center">
+          <div class="relative">
+            <div class="absolute -inset-4 bg-gradient-to-br from-secondary/40 to-transparent rounded-[2.5rem] blur-2xl"></div>
+            <div class="relative bg-white/10 backdrop-blur-md border border-white/20 rounded-[2rem] p-6 shadow-2xl">
+              <img src="rampyimg.jpeg" alt="REMPY" class="w-72 h-72 object-cover rounded-2xl ring-4 ring-secondary" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- Services Section -->
+    <section id="ventajas" class="py-20 lg:py-28 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-tertiary text-secondary font-bold text-sm uppercase tracking-widest mb-4">Ventajas</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-primary">
+                    ¿Por qué elegirnos?
+                </h2>
+            </div>
+
+            <p class="text-lg md:text-xl text-center max-w-3xl mx-auto mb-10 text-primary/80">
+                En REMPY trabajamos como un servicio tercerizado especializado en la gestión y venta de créditos, conectándote con las mejores opciones del mercado.
+            </p>
+
+            <div class="flex items-center justify-center gap-4 mb-8">
+                <span class="h-px w-12 bg-secondary/40"></span>
+                <h3 class="text-2xl md:text-3xl font-extrabold text-secondary text-center tracking-tight">Te ofrecemos:</h3>
+                <span class="h-px w-12 bg-secondary/40"></span>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto">
+                <div class="flex items-center gap-4 p-5 rounded-2xl bg-tertiary text-primary shadow-sm hover:shadow-lg transition">
+                    <span class="flex-shrink-0 w-9 h-9 rounded-full bg-secondary text-[#0B4D56] flex items-center justify-center font-bold">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <p class="text-base md:text-lg"><span class="font-semibold text-secondary">Aprobación en el día</span>, sin vueltas ni demoras.</p>
+                </div>
+                <div class="flex items-center gap-4 p-5 rounded-2xl bg-tertiary text-primary shadow-sm hover:shadow-lg transition">
+                    <span class="flex-shrink-0 w-9 h-9 rounded-full bg-secondary text-[#0B4D56] flex items-center justify-center font-bold">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <p class="text-base md:text-lg"><span class="font-semibold text-secondary">Cobertura en todo Paraguay</span>, estés donde estés.</p>
+                </div>
+                <div class="flex items-center gap-4 p-5 rounded-2xl bg-tertiary text-primary shadow-sm hover:shadow-lg transition">
+                    <span class="flex-shrink-0 w-9 h-9 rounded-full bg-secondary text-[#0B4D56] flex items-center justify-center font-bold">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <p class="text-base md:text-lg"><span class="font-semibold text-secondary">Proceso transparente y seguro</span>, con total claridad en cada paso.</p>
+                </div>
+                <div class="flex items-center gap-4 p-5 rounded-2xl bg-tertiary text-primary shadow-sm hover:shadow-lg transition">
+                    <span class="flex-shrink-0 w-9 h-9 rounded-full bg-secondary text-[#0B4D56] flex items-center justify-center font-bold">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <p class="text-base md:text-lg"><span class="font-semibold text-secondary">Asesoría personalizada</span>, para que encuentres el crédito que realmente se adapta a tu necesidad.</p>
+                </div>
+                <div class="flex items-center gap-4 p-5 rounded-2xl bg-tertiary text-primary shadow-sm hover:shadow-lg transition md:col-span-2">
+                    <span class="flex-shrink-0 w-9 h-9 rounded-full bg-secondary text-[#0B4D56] flex items-center justify-center font-bold">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <p class="text-base md:text-lg"><span class="font-semibold text-secondary">Opciones flexibles</span>, pensadas para personas y empresas que buscan soluciones rápidas y confiables.</p>
+                </div>
+            </div>
+
+            <div class="max-w-6xl mx-auto mt-16">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="group rounded-3xl bg-gradient-to-b from-tertiary to-white border border-secondary/10 p-8 text-center shadow-lg hover:-translate-y-2 transition">
+                        <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-primary to-[#224B59] flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                                <polyline points="12 6 12 12 16 14" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Aprobación en el día</h3>
+                        <p class="text-primary/70">Respuesta inmediata en menos de 24 horas. Tu tiempo vale oro.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="group rounded-3xl bg-gradient-to-b from-tertiary to-white border border-secondary/10 p-8 text-center shadow-lg hover:-translate-y-2 transition">
+                        <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-secondary to-[#08A18D] flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">100% Digital y Seguro</h3>
+                        <p class="text-primary/70">Gestioná todo desde tu celular con total confidencialidad.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="group rounded-3xl bg-gradient-to-b from-tertiary to-white border border-secondary/10 p-8 text-center shadow-lg hover:-translate-y-2 transition">
+                        <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-secondary-soft to-secondary flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path d="M21.801 10A10 10 0 1 1 17 3.335"/>
+                                <path d="m9 11 3 3L22 4"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Requisitos Flexibles</h3>
+                        <p class="text-primary/70">Nos adaptamos a tu situación. Lo importante es darte soluciones reales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works Section -->
+    <section id="como_funciona" class="py-20 lg:py-28 relative overflow-hidden" style="background-image: linear-gradient(160deg, #0B4D56 0%, #134455 60%, #0B4D56 100%);">
+        <div class="absolute inset-0 z-0 pattern-grid"></div>
+        <div class="blob w-96 h-96 -top-24 -right-24" style="background:#03A991;"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-14">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-secondary text-[#0B4D56] font-bold text-sm uppercase tracking-widest mb-4">Así de fácil</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white">
+                    Así de fácil es obtener tu dinero
+                </h2>
+                <p class="text-lg text-center max-w-2xl mx-auto mt-4 text-white/80">
+                    Seguí estos simples pasos y conseguí tu crédito sin vueltas.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Paso 1 -->
+                <div class="relative bg-panel/80 backdrop-blur-md border border-white/15 rounded-3xl p-8 text-center hover:-translate-y-2 transition shadow-2xl">
+                    <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-gradient-to-br from-secondary to-[#08A18D] text-[#0B4D56] flex items-center justify-center text-2xl font-extrabold shadow-lg border-4 border-white/20">
+                        1
+                    </div>
+                    <h3 class="text-2xl font-extrabold mb-3 text-white">Habla con nosotros</h3>
+                    <p class="text-white/75 mb-2">Iniciá la conversación por WhatsApp. Es rápido y sin compromiso.</p>
+                    <a href="https://wa.me/595982513277" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-secondary text-[#0B4D56] font-semibold shadow hover:bg-[#08A18D] transition mt-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-5 h-5" />
+                        Escríbenos ahora
+                    </a>
+                </div>
+                <!-- Paso 2 -->
+                <div class="relative bg-panel/80 backdrop-blur-md border border-white/15 rounded-3xl p-8 text-center hover:-translate-y-2 transition shadow-2xl">
+                    <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-gradient-to-br from-[#224B59] to-primary text-secondary-soft flex items-center justify-center text-2xl font-extrabold shadow-lg border-4 border-white/20">
+                        2
+                    </div>
+                    <h3 class="text-2xl font-extrabold mb-3 text-white">Recibí tu oferta</h3>
+                    <p class="text-white/75 mb-2">Analizamos tu perfil al instante y te enviamos una propuesta a tu medida.</p>
+                    <span class="inline-block px-3 py-1 rounded-full bg-secondary/15 text-secondary-soft font-semibold mt-4">¡Sin papeleos!</span>
+                </div>
+                <!-- Paso 3 -->
+                <div class="relative bg-panel/80 backdrop-blur-md border border-white/15 rounded-3xl p-8 text-center hover:-translate-y-2 transition shadow-2xl">
+                    <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-gradient-to-br from-secondary-soft to-secondary text-[#0B4D56] flex items-center justify-center text-2xl font-extrabold shadow-lg border-4 border-white/20">
+                        3
+                    </div>
+                    <h3 class="text-2xl font-extrabold mb-3 text-white">¡Retirá tu préstamo!</h3>
+                    <p class="text-white/75 mb-2">Pasás a retirar tu dinero de la sucursal más cercana.</p>
+                    <span class="inline-block px-3 py-1 rounded-full bg-secondary/15 text-secondary-soft font-semibold mt-4">Dinero rápido</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 lg:py-28 bg-tertiary">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Texto -->
+                <div>
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-secondary/10 text-secondary font-bold text-sm uppercase tracking-widest mb-4">Contacto</span>
+                    <h2 class="text-4xl md:text-5xl font-extrabold mb-6 text-primary">
+                        ¡Conectá con el equipo de REMPY!
+                    </h2>
+                    <h3 class="text-2xl font-bold text-secondary mb-4">
+                        Servicio tercerizado de ventas de créditos en todo Paraguay
+                    </h3>
+                    <div class="space-y-5 text-primary/80">
+                        <p class="text-lg">
+                            Somos tu puente directo con las mejores opciones de crédito del mercado. En REMPY, simplificamos el proceso para que obtengas tu préstamo sin complicaciones ni demoras.
+                        </p>
+                        <p class="text-lg">
+                            Nuestro equipo te acompaña en cada paso, garantizando seguridad, rapidez y atención personalizada. ¡Tu solución financiera está a un mensaje de distancia!
+                        </p>
+                    </div>
+                    <p class="text-2xl font-semibold text-primary mt-8">Consultas: <span class="font-bold text-secondary">+595 982 513277</span></p>
+                </div>
+
+                <!-- Tarjeta -->
+                <div class="bg-white rounded-3xl shadow-2xl border border-secondary/15 p-8 md:p-10">
+                    <ul class="mb-8 grid grid-cols-1 gap-5 text-primary">
+                        <li class="flex items-center gap-3">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-secondary/15 text-secondary flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                            </span>
+                            Aprobación en el día, estés donde estés
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-secondary/15 text-secondary flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                            </span>
+                            Proceso 100% digital, seguro y transparente
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-secondary/15 text-secondary flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                            </span>
+                            Asesoría personalizada para cada cliente
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-secondary/15 text-secondary flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                            </span>
+                            Soluciones rápidas y flexibles para personas y empresas
+                        </li>
+                    </ul>
+                    <div class="flex flex-col md:flex-row gap-4">
+                        <a
+                            href="https://wa.me/595982513277"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-secondary text-[#0B4D56] font-semibold shadow-lg hover:bg-[#08A18D] transition"
+                        >
+                            <img
+                                src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                                alt="WhatsApp Logo"
+                                class="w-5 h-5"
+                            />
+                            Chateá por WhatsApp
+                        </a>
+                        <a
+                            href="https://www.facebook.com/share/19S2LgXk8W/?mibextid=wwXIfr"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center gap-2 bg-[#1877F2] text-white py-3.5 px-6 rounded-full font-semibold hover:bg-[#0e5fc7] transition-colors"
+                        >
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"></path>
+                            </svg>
+                            ¡Síguenos en Facebook!
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto 2: banner CTA -->
+    <section id="contacto2" class="py-12 lg:py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="relative overflow-hidden rounded-[2rem] px-8 py-12 md:py-16 text-center" style="background-image: linear-gradient(135deg, #134455 0%, #03A991 130%);">
+                <div class="absolute inset-0 pattern-grid"></div>
+                <div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center">
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-6 text-white">
+                        ¿Querés que te asesoremos personalmente?
+                    </h2>
+                    <p class="text-lg text-center mb-8 text-white/90">
+                        Escribinos al WhatsApp y uno de nuestros asesores te responderá a la brevedad.
+                    </p>
+                    <a
+                        href="https://wa.me/595982513277?text=Hola,%20me%20interesa%20su%20servicio.%20Quisiera%20recibir%20más%20información."
+                        class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-[#0B4D56] font-bold shadow-xl hover:bg-secondary-soft transition duration-300 ease-in-out"
+                    >
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                            alt="WhatsApp Logo"
+                            class="w-5 h-5"
+                        />
+                        Contactar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-petrol-deep text-white pt-12">
+        <div class="h-1.5 bg-gradient-to-r from-secondary via-secondary-soft to-secondary"></div>
+        <div class="container mx-auto px-4 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <img src="rampyimg.jpeg" alt="REMPY" class="w-8 h-8 rounded-full object-cover ring-2 ring-secondary" />
+                        REMPY
+                    </h3>
+                    <p class="text-gray-300">
+                        Créditos rápidos y seguros en Paraguay. Confianza, cercanía y soluciones a tu medida.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contacto</h3>
+                    <p class="mb-2">
+                        <strong>Teléfono:</strong> +595 982 513277
+                    </p>
+                    <p class="mb-2">
+                        <strong>Área de cobertura:</strong> Todo el territorio nacional.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Síguenos</h3>
+                    <div class="flex space-x-4">
+                        <!-- Facebook -->
+                        <a
+                            href="https://www.facebook.com/share/19S2LgXk8W/?mibextid=wwXIfr"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-10 h-10 rounded-full bg-white/5 border border-white/15 hover:bg-secondary flex items-center justify-center transition-colors"
+                        >
+                            <svg class="w-6 h-6 text-white hover:text-[#0B4D56]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"></path>
+                            </svg>
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a
+                            href="https://wa.me/595982513277"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-10 h-10 rounded-full bg-white/5 border border-white/15 hover:bg-secondary flex items-center justify-center transition-colors"
+                        >
+                            <svg class="w-6 h-6 text-white hover:text-[#0B4D56]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M20.465 3.54a12.252 12.252 0 00-8.733-3.617c-6.78 0-12.293 5.513-12.293 12.293 0 2.164.567 4.278 1.645 6.147L0 24l6.193-1.635a12.204 12.204 0 005.858 1.494h.005c6.781 0 12.293-5.513 12.293-12.293a12.252 12.252 0 00-3.584-8.728l-.3-.298zm-8.733 18.901h-.005a10.142 10.142 0 01-5.166-1.413l-.371-.22-3.84 1.009.98-3.637-.251-.396a10.22 10.22 0 01-1.559-5.44c0-5.635 4.587-10.221 10.227-10.221a10.15 10.15 0 017.235 2.997 10.15 10.15 0 012.963 7.236c0 5.635-4.587 10.221-10.223 10.221zm5.607-7.655c-.308-.154-1.823-.9-2.106-1.004-.283-.103-.489-.154-.695.154-.205.308-.797.983-.977 1.189-.18.205-.36.231-.668.077-.307-.154-1.3-.478-2.477-1.525-.915-.816-1.533-1.823-1.713-2.131-.18-.308-.019-.475.135-.629.138-.138.308-.36.462-.54.154-.18.205-.308.308-.513.103-.206.051-.386-.026-.54-.077-.154-.695-1.674-.952-2.294-.251-.602-.505-.514-.695-.524a12.452 12.452 0 00-.617-.01c-.219 0-.566.077-.86.386-.295.308-1.119 1.093-1.119 2.664 0 1.572 1.145 3.093 1.299 3.299.154.205 2.158 3.299 5.234 4.622 1.162.5 2.046.67 2.743.863.713.227 1.36.195 1.872.118.57-.085 1.755-.719 2-1.412.245-.693.245-1.29.171-1.412-.075-.128-.281-.205-.588-.359z" clip-rule="evenodd"></path>
+                            </svg>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a
+                            href="https://www.instagram.com/rem.solfin?igsh=OXV2NmZmdTlyMHRm&utm_source=qr"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-10 h-10 rounded-full bg-white/5 border border-white/15 hover:bg-secondary flex items-center justify-center transition-colors"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-white hover:text-[#0B4D56]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/15 mt-10 pt-8 text-center">
+                <p class="text-gray-400">
+                    &copy; <span id="currentYear"></span> REMPY. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+        <a href="https://wa.me/595982513277" target="_blank" rel="noopener noreferrer"
+            class="fixed bottom-6 right-6 z-50 bg-secondary hover:bg-[#08A18D] text-[#0B4D56] rounded-full w-14 h-14 shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill-rule="evenodd" d="M20.465 3.54a12.252 12.252 0 00-8.733-3.617c-6.78 0-12.293 5.513-12.293 12.293 0 2.164.567 4.278 1.645 6.147L0 24l6.193-1.635a12.204 12.204 0 005.858 1.494h.005c6.781 0 12.293-5.513 12.293-12.293a12.252 12.252 0 00-3.584-8.728l-.3-.298zm-8.733 18.901h-.005a10.142 10.142 0 01-5.166-1.413l-.371-.22-3.84 1.009.98-3.637-.251-.396a10.22 10.22 0 01-1.559-5.44c0-5.635 4.587-10.221 10.227-10.221a10.15 10.15 0 017.235 2.997 10.15 10.15 0 012.963 7.236c0 5.635-4.587 10.221-10.223 10.221zm5.607-7.655c-.308-.154-1.823-.9-2.106-1.004-.283-.103-.489-.154-.695.154-.205.308-.797.983-.977 1.189-.18.205-.36.231-.668.077-.307-.154-1.3-.478-2.477-1.525-.915-.816-1.533-1.823-1.713-2.131-.18-.308-.019-.475.135-.629.138-.138.308-.36.462-.54.154-.18.205-.308.308-.513.103-.206.051-.386-.026-.54-.077-.154-.695-1.674-.952-2.294-.251-.602-.505-.514-.695-.524a12.452 12.452 0 00-.617-.01c-.219 0-.566.077-.86.386-.295.308-1.119 1.093-1.119 2.664 0 1.572 1.145 3.093 1.299 3.299.154.205 2.158 3.299 5.234 4.622 1.162.5 2.046.67 2.743.863.713.227 1.36.195 1.872.118.57-.085 1.755-.719 2-1.412.245-.693.245-1.29.171-1.412-.075-.128-.281-.205-.588-.359z" clip-rule="evenodd"></path>
+            </svg>
+        </a>
+
+    </footer>
+
+
+
+    <!-- JavaScript for functionality -->
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuIcon = document.getElementById('menuIcon');
+            const closeIcon = document.getElementById('closeIcon');
+
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            }
+        }
+
+        function closeMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuIcon = document.getElementById('menuIcon');
+            const closeIcon = document.getElementById('closeIcon');
+
+            mobileMenu.classList.add('hidden');
+            menuIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+        }
+
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

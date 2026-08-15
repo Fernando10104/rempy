@@ -1,0 +1,89 @@
+==============================================================
+  PALETA DE COLORES RAMPY
+  Web de Créditos — Basada en los colores del logo
+==============================================================
+
+Colores extraídos del logo:
+  - Fondo azul petróleo profundo (#134455) — 93% del logo
+  - Acentos verde esmeralda / turquesa
+  - Blanco para tipografía
+  - Azul marino-teal para profundidad
+
+--------------------------------------------------------------
+ 1) COLORES PRINCIPALES (BRAND)
+--------------------------------------------------------------
+  Primario oscuro   #134455   rgb(19,68,85)     Azul petróleo profundo
+  Primario medio    #1C4251   rgb(28,66,81)     Teal medio
+  Primario claro    #224B59   rgb(34,75,89)     Teal azulado claro
+  Acento (CTA)      #03A991   rgb(3,169,145)    Verde esmeralda brillante
+  Acento hover      #08A18D   rgb(8,161,141)    Esmeralda oscuro
+  Acento suave      #63C3B8   rgb(99,195,184)   Turquesa claro
+  Blanco            #FEFEFE   rgb(254,254,254)  Blanco puro
+  Negro suave       #030407   rgb(3,4,7)        Casi negro (sombras)
+
+  USO:
+  - #134455: header, footer, barras de navegación, fondo de secciones
+  - #03A991: botones de acción principal ("Solicitar crédito", "Enviar")
+  - #63C3B8: enlaces, iconos, detalles, resaltados
+  - #FEFEFE: texto principal sobre fondos oscuros
+
+--------------------------------------------------------------
+ 2) FONDOS Y SUPERFICIES (UI)
+--------------------------------------------------------------
+  Fondo principal   #134455   rgb(19,68,85)     Fondo de la app
+  Fondo alterno     #113842   rgb(17,56,66)     Fondo de secciones secundarias
+  Panel/Tarjeta     #1C4251   rgb(28,66,81)     Tarjetas, formularios
+  Panel hover       #224B59   rgb(34,75,89)     Hover de tarjetas
+  Borde suave       #2A5A68   rgb(42,90,104)    Bordes y divisores
+  Sombra base       #030407   rgb(3,4,7)        Sombras (con opacidad)
+
+--------------------------------------------------------------
+ 3) TEXTOS
+--------------------------------------------------------------
+  Texto principal   #FEFEFE   rgb(254,254,254)  Títulos y cuerpo
+  Texto secundario  #9DACB6   rgb(157,172,182)  Subtítulos, metadatos
+  Texto sobre claro #0B4D56   rgb(11,77,86)     Texto sobre fondos claros
+  Enlace            #63C3B8   rgb(99,195,184)   Links y acciones
+  Enlace hover      #03A991   rgb(3,169,145)    Links al pasar el mouse
+
+--------------------------------------------------------------
+ 4) ESTADOS / COLORES SEMÁNTICOS (armonizados)
+--------------------------------------------------------------
+  Éxito             #2FD88A   rgb(47,216,138)   Crédito aprobado, pagos OK
+  Advertencia       #F5B840   rgb(245,184,64)   Pendientes, avisos
+  Error             #FF6B6B   rgb(255,107,107)  Rechazo, campos inválidos
+  Info              #63C3B8   rgb(99,195,184)   Mensajes informativos
+
+--------------------------------------------------------------
+ 5) GRADIENTES
+--------------------------------------------------------------
+  Gradiente hero    #134455 → #03A991   Fondo de portada / hero
+  Gradiente botón   #03A991 → #08A18D   Botones CTA
+  Gradiente fondo   #0B4D56 → #134455   Fondo general con profundidad
+
+--------------------------------------------------------------
+ 6) COMBINACIONES RECOMENDADAS
+--------------------------------------------------------------
+  - Header:   fondo #134455, logo blanco, CTA #03A991
+  - Tarjeta:  fondo #1C4251, borde #2A5A68, título #FEFEFE, texto #9DACB6
+  - Botón OK: fondo #03A991, texto #030407 (alto contraste)
+  - Botón 2do: borde #63C3B8, texto #63C3B8, fondo transparente
+  - Estados de crédito:
+      Aprobado   → fondo #2FD88A (con texto oscuro)
+      Pendiente  → fondo #F5B840
+      Rechazado  → fondo #FF6B6B
+
+==============================================================
+  RESUMEN RÁPIDO (10 colores clave)
+==============================================================
+  #134455  Azul petróleo     (fondo principal)
+  #113842  Petróleo oscuro   (fondo alterno)
+  #1C4251  Panel             (tarjetas)
+  #03A991  Verde esmeralda   (CTA principal)
+  #63C3B8  Turquesa claro    (detalles, enlaces)
+  #FEFEFE  Blanco            (texto principal)
+  #9DACB6  Gris azulado      (texto secundario)
+  #2FD88A  Verde éxito       (aprobado)
+  #F5B840  Ámbar             (pendiente)
+  #FF6B6B  Rojo coral        (error/rechazo)
+==============================================================
